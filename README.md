@@ -19,8 +19,8 @@ If OpenRouter runs out of credits, I would switch to Google Gemini API from Goog
 
 ## Live Deployment
 
-**Frontend:** Add your deployed frontend URL here  
-**Backend:** Add your deployed backend URL here
+Frontend: Add your live frontend URL here
+Backend: https://first-ai-chatbot-1.onrender.com
 
 ## Local Setup
 

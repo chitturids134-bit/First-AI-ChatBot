@@ -13,6 +13,9 @@ const PORT = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 
+// Serve static files from frontend folder
+app.use(express.static("../frontend"));
+
 // Health check route to verify server status
 app.get("/health", (req, res) => {
   res.json({ status: "ok" });
